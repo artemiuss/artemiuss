@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 264" width="1200" height="264">
+  <title>Artem Avetian · @artemiuss</title>
+  <desc>A cyclist rides past a lit cabin in the mountains at sunset.</desc>
+  <defs>
+    <radialGradient id="sky" cx="74%" cy="60%" r="64%" gradientTransform="translate(0 -1.2) scale(1 3)">
+      <stop stop-color="#ffbd79"/>
+      <stop offset=".22" stop-color="#d97079"/>
+      <stop offset=".42" stop-color="#634e87"/>
+      <stop offset=".7" stop-color="#203962"/>
+      <stop offset="1" stop-color="#0c2139"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff7c2"/>
+      <stop offset="1" stop-color="#ffb370"/>
+    </linearGradient>
+    <path id="fir" d="M0 0l-6 17 3-1-7 13 5-2-8 15 6-2-9 17 14-4v10h4V53l14 4-9-17 6 2-8-15 5 2-7-13 3 1Z"/>
+    <path id="star" d="M0-5 1-1 5 0 1 1 0 5-1 1-5 0-1-1Z"/>
+    <clipPath id="frame"><rect width="1200" height="264" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0h1200v264H0z"/>
+    <g fill="#defaff">
+      <use xlink:href="#star" x="548" y="54"/>
+      <use xlink:href="#star" x="1140" y="37"/>
+      <use xlink:href="#star" x="197" y="39"/>
+      <path stroke="#defaff" stroke-width="3" stroke-linecap="round" d="M42 54h0m238-23h0m115 24h0m88-39h0m124 70h0m32-57h0m101 24h0m259-25h0m83 32h0M32 174h0m473-20h0m-46 49h0"/>
+    </g>
+    <circle cx="887" cy="121" r="82" fill="#ffce91" opacity=".12"/>
+    <circle cx="887" cy="121" r="66" fill="url(#sun)"/>
+    <path fill="#ffcbac" opacity=".52" d="M664 90h129l-30-5h-56zm286-13h104l-39-4h-32zm-181 35h94l-30 3zm139-17h96l-37 4z"/>
+    <!-- The ridges fade into the valley. -->
+    <path fill="#795178" d="M478 222 672 105l29 16 61-42 85 66 40-17 38 20 101-62 95 58 79-16v136H478z"/>
+    <path fill="#ffa688" d="m710 115 52-36 53 41-46-23 5 12-16-15-17 14 3-8zm269 0 47-29 39 24-38-12-15 12 4-10z"/>
+    <path fill="#443e70" d="m394 245 119-60 82-43 35 12 72-30 131 56 83 9 138-60 65-45 81 44v136H394z"/>
+    <path fill="#233859" d="m0 207 120 21 81-21 108 20 81-17 115 17 122-52 103-17 99 43 119-3 99-31 153-35v132H0z"/>
+    <g fill="#132b44">
+      <path d="M0 218q205 14 407 24t361-34l432-39v95H0Z"/>
+      <use xlink:href="#fir" transform="translate(493 187) scale(.9)"/>
+      <use xlink:href="#fir" transform="translate(518 198) scale(.7)"/>
+      <use xlink:href="#fir" transform="translate(552 161) scale(1.3)"/>
+      <use xlink:href="#fir" transform="translate(579 183) scale(.9)"/>
+      <use xlink:href="#fir" transform="translate(743 164) scale(.9)"/>
+      <use xlink:href="#fir" transform="translate(762 181) scale(.6)"/>
+      <use xlink:href="#fir" transform="translate(1043 136) scale(.9)"/>
+      <use xlink:href="#fir" transform="translate(1073 116) scale(1.2)"/>
+    </g>
+    <!-- Cabin -->
+    <path fill="#0b1b30" d="M608 232v-49l30-28h47l32 29v43zM686 164v-24h10v33z"/>
+    <path fill="#203650" d="M656 221v-37l30-27 28 27v35z"/>
+    <path fill="none" stroke="#ffb57a" stroke-width="4" d="m650 188 36-34 35 34"/>
+    <path fill="#ffda88" d="M670 186h12v12h-12zm16 0h12v12h-12zm-64 4h17v12h-17z"/>
+    <path fill="#09182a" d="M0 219q223 28 424 25t364-31l245-30q69-8 167-38v119H0z"/>
+    <g fill="#09182a">
+      <use xlink:href="#fir" transform="translate(598 154) scale(1.5)"/>
+      <use xlink:href="#fir" transform="translate(1098 90) scale(1.6)"/>
+      <use xlink:href="#fir" transform="translate(1142 26) scale(2.6)"/>
+      <use xlink:href="#fir" transform="translate(1185 63) scale(2)"/>
+    </g>
+    <!-- A road bike on the climb -->
+    <g transform="translate(916 194) rotate(-7)" fill="none" stroke="#09182a" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke-width="5">
+        <circle cx="-39" cy="-28" r="27"/>
+        <circle cx="41" cy="-28" r="27"/>
+        <path d="m-39-28 28-26 11 30h-39zm28-26 40-3-29 33m41-4L26-66h12q12 0 5 9M-14-64l3 10m-12-10h16"/>
+      </g>
+      <path stroke-width="10" d="m-16-72 24 14 1 23"/>
+      <path stroke-width="12" d="m-14-72 12 22-11 36 7 1"/>
+      <path stroke-width="9" d="m10-91 8 18 18 7"/>
+      <path fill="#09182a" d="M-25-70q4-16 25-27 14-7 19 4l-9 14-16 14Z"/>
+      <path fill="#59e2cd" stroke="none" d="M-20-83Q4-108 16-97l4 8-25 15Z"/>
+      <circle cx="24" cy="-103" r="10" fill="#09182a"/>
+      <path fill="#09182a" d="M11-102q-1-17 18-13l10 7z"/>
+    </g>
+    <g transform="translate(58 0)">
+      <text y="132" fill="#f5fbff" font-family="Arial, Helvetica, sans-serif" font-size="74" font-weight="700" letter-spacing="-3">Artem Avetian</text>
+      <text y="182" fill="#70ead4" font-family="Consolas, 'Liberation Mono', monospace" font-size="32" font-weight="bold">&gt; artemiuss<tspan dx="4">_</tspan></text>
+    </g>
+  </g>
+</svg>

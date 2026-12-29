@@ -1,27 +1,34 @@
-# Artem Avetian
+![Artem Avetian · @artemiuss — a cyclist climbing past a lit cabin at sunset](./skyline.svg)
 
-I build tools for Windows, Linux and Home Assistant. My home automation projects help estimate how long a battery will last during an outage. On my workstation, I keep Docker data and Git worktrees on a separate SSD so I can run coding agents for longer without stopping WSL to compact its disk.
+I build tools for Home Assistant, Windows and Linux. I like knowing how long a battery will last, what’s filling up a disk and who created that climb on Strava.
 
-## Home power
+## ⚡ Will the battery last until morning?
 
-[**Home Assistant Power Suite**](https://artemiuss.github.io/ha-power-suite/) brings together five tools for monitoring and managing electricity at home.
+I built [**Home Assistant Power Suite**](https://github.com/artemiuss/ha-power-suite) to work out what I can leave on during an outage.
 
-- [Forecast battery runtime](https://github.com/artemiuss/ha-battery-forecast) and [see which plugs draw the most power](https://github.com/artemiuss/ha-plug-monitoring).
-- [Switch loads during outages](https://github.com/artemiuss/ha-grid-load-manager) and [schedule updates around power availability](https://github.com/artemiuss/ha-power-aware-updates).
-- [Check grid and battery status from the Windows tray](https://github.com/artemiuss/ha-battery-tray).
+In the demo, a 14.4 kWh battery at 76% charge lasts about **12 h 20 min** at 720 W. Double the load to 1,440 W and the estimate drops to **6 h 10 min**.
 
-## Windows and WSL
+**[Try the battery calculator →](https://artemiuss.github.io/ha-power-suite/)** · Runs in your browser with sample data.
 
-| Project | What it does |
-| --- | --- |
-| [WSL Physical Disk Automount](https://github.com/artemiuss/wsl-physical-disk-automount) | Keeps Docker data and Git worktrees on a dedicated ext4 disk and restores mounts when WSL restarts. |
-| [Sysadmin Toolkit](https://github.com/artemiuss/sysadmin-toolkit) | Previews cleanup, compacts WSL disks and verifies Windows file backups. |
-| [Powercom UPS Beeper](https://github.com/artemiuss/powercom-ups-beeper) | Reads and controls the alarm on a supported UPS over USB HID from PowerShell. |
+- [Battery Forecast](https://github.com/artemiuss/ha-battery-forecast) estimates runtime. [Plug Monitoring](https://github.com/artemiuss/ha-plug-monitoring) shows where the watts go.
+- [Grid Load Manager](https://github.com/artemiuss/ha-grid-load-manager) can switch off appliances by priority. [Power-Aware Updates](https://github.com/artemiuss/ha-power-aware-updates) waits for stable power.
+- [BatteryTray](https://github.com/artemiuss/ha-battery-tray) puts the battery level and outage alerts in the Windows system tray.
 
-## Databases and streaming
+## 🛠️ Windows & WSL
 
-I maintain a [PostgreSQL agent skill](https://github.com/artemiuss/postgresql-skill) for database design and operations. My experiments include [comparing PostgreSQL, MySQL and MongoDB](https://github.com/artemiuss/DBs_performance_benchmarking) and [measuring Kafka throughput](https://github.com/artemiuss/kafka_throughput_investigation) as the number of producers, consumers and partitions changes.
+I moved Docker data and Git worktrees to a dedicated SSD. Now I can let coding agents build and test for hours without stopping WSL to compact its virtual disk.
 
-## Cycling
+- [**WSL Physical Disk Automount**](https://github.com/artemiuss/wsl-physical-disk-automount) reconnects the SSD and restores the mounts after a restart.
+- [**Sysadmin Toolkit**](https://github.com/artemiuss/sysadmin-toolkit) lets me preview cleanup, compact WSL disks and test Windows backup restores.
+- [**Powercom UPS Beeper**](https://github.com/artemiuss/powercom-ups-beeper) reads battery stats and controls the alarm on my UPS from PowerShell.
 
-Curious who created a segment on Strava? [Strava Segment Data](https://github.com/artemiuss/Strava-Segment-Data) adds the creator and creation date to the segment page in Chrome.
+## 🗄️ Databases & streaming
+
+I maintain a [**PostgreSQL skill for coding agents**](https://github.com/artemiuss/postgresql-skill) covering schema design, migrations and production troubleshooting.
+
+- [**Database benchmarks**](https://github.com/artemiuss/DBs_performance_benchmarking) — I extended YCSB to test PostgreSQL’s `jsonb` and MySQL’s binary JSON alongside MongoDB.
+- [**Kafka throughput**](https://github.com/artemiuss/kafka_throughput_investigation) — I used a million Reddit comments to test how throughput changes with the number of producers, consumers and partitions.
+
+## 🚴 After the ride
+
+My Chrome extension [**Strava Segment Data**](https://github.com/artemiuss/Strava-Segment-Data) adds a **Segment info** button to Strava. Click it to see who created the segment and when.

@@ -4,7 +4,7 @@ Tools for Home Assistant, Windows, WSL, Android and Strava.
 
 ## ⚡ Will the battery last until morning?
 
-[**Home Assistant Power Suite**](https://artemiuss.github.io/ha-power-suite/) estimates battery runtime and helps decide which appliances can stay on during an outage. The site has a battery calculator and interactive demos. The code is [on GitHub](https://github.com/artemiuss/ha-power-suite).
+[**Home Assistant Power Suite**](https://artemiuss.github.io/ha-power-suite/) estimates battery runtime and helps decide which appliances can stay on during an outage. Explore the battery calculator and interactive demos on the site, or browse the [source code](https://github.com/artemiuss/ha-power-suite).
 
 The suite includes six tools:
 

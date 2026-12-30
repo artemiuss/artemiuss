@@ -24,8 +24,6 @@ I built [**Home Assistant Power Suite**](https://artemiuss.github.io/ha-power-su
 
 🛠️ **Windows & WSL** · I use PowerShell to [mount an SSD for WSL](https://github.com/artemiuss/wsl-physical-disk-automount), [verify backups](https://github.com/artemiuss/sysadmin-toolkit) and [monitor my UPS](https://github.com/artemiuss/powercom-ups-beeper).
 
-🗄️ **Databases** · I maintain a [PostgreSQL skill for coding agents](https://github.com/artemiuss/postgresql-skill).
-
 📝 **Android** · I'm designing a [notes app](https://github.com/artemiuss/notes-android) that keeps plain Markdown files in Google Drive and never loses text in sync. No app to install yet.
 
 🚴 **Cycling** · [Strava Segment Data](https://github.com/artemiuss/Strava-Segment-Data) shows who created a segment and when.

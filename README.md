@@ -1,10 +1,10 @@
 ![Artem Avetian · @artemiuss — a cyclist climbing past a lit cabin at sunset](./skyline.svg)
 
-I build tools for Home Assistant, Windows and Linux. Sometimes a bike ride turns into a Chrome extension.
+Open-source tools for Home Assistant, Windows, WSL, Android and Strava.
 
 ## ⚡ Will the battery last until morning?
 
-I built [**Home Assistant Power Suite**](https://artemiuss.github.io/ha-power-suite/) to see what I can leave on during an outage. Try the battery calculator and the demos in your browser:
+[**Home Assistant Power Suite**](https://artemiuss.github.io/ha-power-suite/) estimates battery runtime and helps decide which appliances can stay on during an outage. The battery calculator and demos run in the browser:
 
 🌐 **[artemiuss.github.io/ha-power-suite](https://artemiuss.github.io/ha-power-suite/)** · [Source code](https://github.com/artemiuss/ha-power-suite)
 
@@ -22,8 +22,8 @@ I built [**Home Assistant Power Suite**](https://artemiuss.github.io/ha-power-su
 
 ## More projects
 
-🛠️ **Windows & WSL** · I use PowerShell to [mount an SSD for WSL](https://github.com/artemiuss/wsl-physical-disk-automount), [verify backups](https://github.com/artemiuss/sysadmin-toolkit) and [monitor my UPS](https://github.com/artemiuss/powercom-ups-beeper).
+🛠️ **Windows & WSL** · PowerShell tools for [mounting physical disks in WSL](https://github.com/artemiuss/wsl-physical-disk-automount), [backups and disk maintenance](https://github.com/artemiuss/sysadmin-toolkit) and [UPS monitoring](https://github.com/artemiuss/powercom-ups-beeper).
 
-📝 **Android** · I'm designing a [notes app](https://github.com/artemiuss/notes-android) that keeps plain Markdown files in Google Drive and never loses text in sync. No app to install yet.
+📝 **Android** · A [notes app](https://github.com/artemiuss/notes-android) that stores plain Markdown files in Google Drive, with sync designed to prevent text loss. In development, no public release yet.
 
-🚴 **Cycling** · [Strava Segment Data](https://github.com/artemiuss/Strava-Segment-Data) shows who created a segment and when.
+🚴 **Cycling** · [Strava Segment Data](https://github.com/artemiuss/Strava-Segment-Data), a Chrome extension that shows who created a segment and when.

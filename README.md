@@ -23,4 +23,6 @@ I built [**Home Assistant Power Suite**](https://github.com/artemiuss/ha-power-s
 
 🗄️ **Databases & streaming** · I maintain a [PostgreSQL skill for coding agents](https://github.com/artemiuss/postgresql-skill) and run [database benchmarks](https://github.com/artemiuss/DBs_performance_benchmarking) and [Kafka throughput tests](https://github.com/artemiuss/kafka_throughput_investigation).
 
+📝 **Android** · I'm designing a [notes app](https://github.com/artemiuss/notes-android) that keeps plain Markdown files in Google Drive and never loses text in sync. No app to install yet.
+
 🚴 **Cycling** · [Strava Segment Data](https://github.com/artemiuss/Strava-Segment-Data) shows who created a segment and when.

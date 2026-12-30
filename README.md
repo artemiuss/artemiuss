@@ -19,6 +19,6 @@ The suite includes six tools:
 
 🛠️ **Windows & WSL** · PowerShell tools for [mounting physical disks in WSL](https://github.com/artemiuss/wsl-physical-disk-automount), [backups and disk maintenance](https://github.com/artemiuss/sysadmin-toolkit) and [UPS monitoring](https://github.com/artemiuss/powercom-ups-beeper).
 
-📝 **Android** · A [notes app](https://github.com/artemiuss/notes-android) that stores plain Markdown files in Google Drive, with sync designed to prevent text loss. In development, no public release yet.
+📝 **Android** · A [notes app](https://github.com/artemiuss/notes-android) that stores plain Markdown files in Google Drive, with sync designed to prevent text loss. [Download the APK](https://github.com/artemiuss/notes-android/releases/latest).
 
 🚴 **Cycling** · [Strava Segment Data](https://github.com/artemiuss/Strava-Segment-Data), a Chrome extension that shows who created a segment and when.

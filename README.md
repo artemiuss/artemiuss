@@ -4,7 +4,9 @@ I build tools for Home Assistant, Windows and Linux. Sometimes a bike ride turns
 
 ## ⚡ Will the battery last until morning?
 
-I built [**Home Assistant Power Suite**](https://github.com/artemiuss/ha-power-suite) to see what I can leave on during an outage. [Try the battery calculator →](https://artemiuss.github.io/ha-power-suite/)
+I built **Home Assistant Power Suite** to see what I can leave on during an outage. Try the battery calculator and the demos in your browser:
+
+🌐 **[artemiuss.github.io/ha-power-suite](https://artemiuss.github.io/ha-power-suite/)** · [Source code](https://github.com/artemiuss/ha-power-suite)
 
 <details>
 <summary>Explore the five tools</summary>

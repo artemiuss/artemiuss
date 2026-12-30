@@ -9,13 +9,14 @@ I built **Home Assistant Power Suite** to see what I can leave on during an outa
 🌐 **[artemiuss.github.io/ha-power-suite](https://artemiuss.github.io/ha-power-suite/)** · [Source code](https://github.com/artemiuss/ha-power-suite)
 
 <details>
-<summary>Explore the five tools</summary>
+<summary>Explore the six tools</summary>
 
 - [Battery Forecast](https://github.com/artemiuss/ha-battery-forecast) estimates remaining runtime.
 - [Plug Monitoring](https://github.com/artemiuss/ha-plug-monitoring) shows which appliances draw the most power.
 - [Grid Load Manager](https://github.com/artemiuss/ha-grid-load-manager) switches off selected loads by priority.
 - [Power-Aware Updates](https://github.com/artemiuss/ha-power-aware-updates) waits for stable power.
 - [BatteryTray](https://github.com/artemiuss/ha-battery-tray) shows battery status in the Windows system tray.
+- [Powercom UPS Beeper](https://github.com/artemiuss/powercom-ups-beeper) shows UPS readings in Home Assistant and controls the beeper.
 
 </details>
 

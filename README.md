@@ -1,6 +1,6 @@
 ![Artem Avetian · @artemiuss — a cyclist climbing past a lit cabin at sunset](./skyline.svg)
 
-Open-source tools for Home Assistant, Windows, WSL, Android and Strava.
+Tools for Home Assistant, Windows, WSL, Android and Strava.
 
 ## ⚡ Will the battery last until morning?
 

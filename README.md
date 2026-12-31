@@ -12,8 +12,7 @@ Edited a note on both devices before they synced? **Notes keeps both versions** 
 
 [**Try the battery calculator**](https://artemiuss.github.io/ha-power-suite/) · [Demos](https://artemiuss.github.io/ha-power-suite/#demos) · [Source](https://github.com/artemiuss/ha-power-suite)
 
-<details>
-<summary>Explore all six tools</summary>
+The suite includes six tools:
 
 - [Battery Forecast](https://github.com/artemiuss/ha-battery-forecast) estimates how long the battery will last at the current load.
 - [Plug Monitoring](https://github.com/artemiuss/ha-plug-monitoring) shows power use by appliance.
@@ -21,8 +20,6 @@ Edited a note on both devices before they synced? **Notes keeps both versions** 
 - [Power-Aware Updates](https://github.com/artemiuss/ha-power-aware-updates) checks grid stability and backup status before installing updates.
 - [Battery Tray](https://github.com/artemiuss/ha-battery-tray) shows battery charge and grid status in the Windows system tray.
 - [Powercom UPS Beeper](https://github.com/artemiuss/powercom-ups-beeper) sends UPS readings to Home Assistant and controls the alarm.
-
-</details>
 
 ## More projects
 

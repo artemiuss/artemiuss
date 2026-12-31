@@ -1,24 +1,31 @@
-![Artem Avetian · @artemiuss — a cyclist climbing past a lit cabin at sunset](./skyline.svg)
+## 📝 Markdown notes for Android
 
-Tools for Home Assistant, Windows, WSL, Android and Strava.
+Write offline on your phone and sync plain Markdown files to a folder in Google Drive. On your computer, open the same files in any text editor.
 
-📝 **Android** · A [notes app](https://github.com/artemiuss/notes-android) that stores plain Markdown files in Google Drive, with sync designed to prevent text loss. [Download the APK](https://github.com/artemiuss/notes-android/releases/latest).
+Edited a note on both devices before they synced? **Notes keeps both versions** so you can compare them line by line.
 
-## ⚡ Will the battery last until morning?
+[**Download the APK**](https://github.com/artemiuss/notes-android/releases/latest) · [Screenshots](https://github.com/artemiuss/notes-android/blob/main/docs/images/screenshots.png) · [Setup](https://github.com/artemiuss/notes-android#install) · [Source](https://github.com/artemiuss/notes-android)
 
-[**Home Assistant Power Suite**](https://artemiuss.github.io/ha-power-suite/) estimates battery runtime and helps decide which appliances can stay on during an outage. Explore the battery calculator and interactive demos on the site, or browse the [source code](https://github.com/artemiuss/ha-power-suite).
+## ⚡ Home Assistant Power Suite
 
-The suite includes six tools:
+**Will the battery last until morning?** Set a target time, see which appliances draw the most power and decide what can stay on during an outage.
 
-- [Battery Forecast](https://github.com/artemiuss/ha-battery-forecast) estimates remaining runtime.
-- [Plug Monitoring](https://github.com/artemiuss/ha-plug-monitoring) shows which appliances draw the most power.
-- [Grid Load Manager](https://github.com/artemiuss/ha-grid-load-manager) switches off selected loads by priority.
-- [Power-Aware Updates](https://github.com/artemiuss/ha-power-aware-updates) waits for stable power.
-- [BatteryTray](https://github.com/artemiuss/ha-battery-tray) shows battery status in the Windows system tray.
-- [Powercom UPS Beeper](https://github.com/artemiuss/powercom-ups-beeper) shows UPS readings in Home Assistant and controls the beeper.
+[**Try the battery calculator**](https://artemiuss.github.io/ha-power-suite/) · [Demos](https://artemiuss.github.io/ha-power-suite/#demos) · [Source](https://github.com/artemiuss/ha-power-suite)
+
+<details>
+<summary>Explore all six tools</summary>
+
+- [Battery Forecast](https://github.com/artemiuss/ha-battery-forecast) estimates how long the battery will last at the current load.
+- [Plug Monitoring](https://github.com/artemiuss/ha-plug-monitoring) shows power use by appliance.
+- [Grid Load Manager](https://github.com/artemiuss/ha-grid-load-manager) calculates how much power you can use until your target time.
+- [Power-Aware Updates](https://github.com/artemiuss/ha-power-aware-updates) checks grid stability and backup status before installing updates.
+- [Battery Tray](https://github.com/artemiuss/ha-battery-tray) shows battery charge and grid status in the Windows system tray.
+- [Powercom UPS Beeper](https://github.com/artemiuss/powercom-ups-beeper) sends UPS readings to Home Assistant and controls the alarm.
+
+</details>
 
 ## More projects
 
-🛠️ **Windows & WSL** · PowerShell tools for [mounting physical disks in WSL](https://github.com/artemiuss/wsl-physical-disk-automount), [backups and disk maintenance](https://github.com/artemiuss/sysadmin-toolkit) and [UPS monitoring](https://github.com/artemiuss/powercom-ups-beeper).
-
-🚴 **Cycling** · [Strava Segment Data](https://github.com/artemiuss/Strava-Segment-Data), a Chrome extension that shows who created a segment and when.
+- [**WSL Physical Disk Automount**](https://github.com/artemiuss/wsl-physical-disk-automount) reconnects physical drives and restores bind mounts after WSL restarts.
+- [**Sysadmin Toolkit**](https://github.com/artemiuss/sysadmin-toolkit) helps you back up Windows profiles, clean up Ubuntu and compact WSL disks.
+- [**Strava Segment Data**](https://github.com/artemiuss/Strava-Segment-Data) adds a button in Chrome that shows who created a Strava segment and when.

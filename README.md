@@ -4,11 +4,15 @@ Write offline on your phone and sync with Google Drive. Your notes are plain Mar
 
 Edited the same note on two devices? Both versions are kept, so you can compare them line by line.
 
+[![Compare the Drive and phone versions of Lentil soup.md](previews/notes.svg)](https://github.com/artemiuss/notes-android/blob/main/docs/images/screenshots.png)
+
 [**Download the APK**](https://github.com/artemiuss/notes-android/releases/latest) · [Screenshots](https://github.com/artemiuss/notes-android/blob/main/docs/images/screenshots.png) · [Setup](https://github.com/artemiuss/notes-android#install)
 
 ## ⚡ [Home Assistant Power Suite](https://github.com/artemiuss/ha-power-suite)
 
 **Will the battery last until morning?** Set a target time, see which appliances draw the most power and decide what can stay on during an outage.
+
+[![Battery calculator showing 12 h 20 min at 76% charge and a 720 W load](previews/power.svg)](https://artemiuss.github.io/ha-power-suite/)
 
 [**Try the battery calculator**](https://artemiuss.github.io/ha-power-suite/) · [Demos](https://artemiuss.github.io/ha-power-suite/#demos)
 

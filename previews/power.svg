@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="218" viewBox="0 0 760 218" font-family="Arial, Helvetica, sans-serif">
+  <title>Backup time calculator</title>
+  <desc>At 76% charge and 720 W, the demo estimates 12 hours and 20 minutes of backup power.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#10262f"/><stop offset="1" stop-color="#153b39"/>
+    </linearGradient>
+    <pattern id="charge" width="12" height="36" patternUnits="userSpaceOnUse">
+      <rect width="9" height="36" rx="2" fill="#c7fa72"/>
+    </pattern>
+  </defs>
+  <rect width="760" height="218" rx="20" fill="url(#bg)"/>
+  <g fill="#c7fa72">
+    <rect x="27" y="24" width="32" height="32" rx="8"/>
+    <path fill="#10262f" d="M46 26 33 42h9l-2 12 13-17h-9Z"/>
+    <path d="M707 50l19-19m-18 0h18v18" fill="none" stroke="#c7fa72" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g fill="#f4fbf8" font-weight="bold">
+    <text x="70" y="49" font-size="28">Backup time</text>
+    <text x="27" y="125" font-size="56">12 h 20 min</text>
+  </g>
+  <g transform="translate(29 152)">
+    <rect width="297" height="36" fill="url(#charge)" opacity=".18"/>
+    <rect width="225" height="36" fill="url(#charge)"/>
+  </g>
+  <path d="M369 79v110" stroke="#fff" stroke-opacity=".2"/>
+  <g font-size="24" fill="#e8f5ef">
+    <text x="410" y="95">Battery charge</text>
+    <text x="410" y="163">Home load</text>
+    <g text-anchor="end" font-weight="bold">
+      <text x="728" y="95">76%</text>
+      <text x="728" y="163">720 W</text>
+    </g>
+  </g>
+  <g stroke-width="7" stroke-linecap="round">
+    <path d="M414 117h310M414 185h310" stroke="#44615f"/>
+    <path d="M414 117h236M414 185h45" stroke="#c7fa72"/>
+  </g>
+  <g fill="#c7fa72">
+    <circle cx="650" cy="117" r="10"/><circle cx="459" cy="185" r="10"/>
+  </g>
+</svg>

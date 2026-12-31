@@ -1,16 +1,16 @@
-## 📝 Markdown notes for Android
+## 📝 [Markdown notes for Android](https://github.com/artemiuss/notes-android)
 
 Write offline on your phone and sync plain Markdown files to a folder in Google Drive. On your computer, open the same files in any text editor.
 
 Edited a note on both devices before they synced? **Notes keeps both versions** so you can compare them line by line.
 
-[**Download the APK**](https://github.com/artemiuss/notes-android/releases/latest) · [Screenshots](https://github.com/artemiuss/notes-android/blob/main/docs/images/screenshots.png) · [Setup](https://github.com/artemiuss/notes-android#install) · [Source](https://github.com/artemiuss/notes-android)
+[**Download the APK**](https://github.com/artemiuss/notes-android/releases/latest) · [Screenshots](https://github.com/artemiuss/notes-android/blob/main/docs/images/screenshots.png) · [Setup](https://github.com/artemiuss/notes-android#install)
 
-## ⚡ Home Assistant Power Suite
+## ⚡ [Home Assistant Power Suite](https://github.com/artemiuss/ha-power-suite)
 
 **Will the battery last until morning?** Set a target time, see which appliances draw the most power and decide what can stay on during an outage.
 
-[**Try the battery calculator**](https://artemiuss.github.io/ha-power-suite/) · [Demos](https://artemiuss.github.io/ha-power-suite/#demos) · [Source](https://github.com/artemiuss/ha-power-suite)
+[**Try the battery calculator**](https://artemiuss.github.io/ha-power-suite/) · [Demos](https://artemiuss.github.io/ha-power-suite/#demos)
 
 The suite includes six tools:
 

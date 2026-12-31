@@ -1,8 +1,8 @@
-## 📝 [Markdown notes for Android](https://github.com/artemiuss/notes-android)
+## 📝 [Notes for Android](https://github.com/artemiuss/notes-android)
 
-Write offline on your phone and sync plain Markdown files to a folder in Google Drive. On your computer, open the same files in any text editor.
+Write offline on your phone and sync with Google Drive. Your notes are plain Markdown files you can open in any text editor.
 
-Edited a note on both devices before they synced? **Notes keeps both versions** so you can compare them line by line.
+Edited the same note on two devices? Both versions are kept, so you can compare them line by line.
 
 [**Download the APK**](https://github.com/artemiuss/notes-android/releases/latest) · [Screenshots](https://github.com/artemiuss/notes-android/blob/main/docs/images/screenshots.png) · [Setup](https://github.com/artemiuss/notes-android#install)
 

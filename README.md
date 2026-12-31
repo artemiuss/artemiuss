@@ -2,6 +2,8 @@
 
 Tools for Home Assistant, Windows, WSL, Android and Strava.
 
+📝 **Android** · A [notes app](https://github.com/artemiuss/notes-android) that stores plain Markdown files in Google Drive, with sync designed to prevent text loss. [Download the APK](https://github.com/artemiuss/notes-android/releases/latest).
+
 ## ⚡ Will the battery last until morning?
 
 [**Home Assistant Power Suite**](https://artemiuss.github.io/ha-power-suite/) estimates battery runtime and helps decide which appliances can stay on during an outage. Explore the battery calculator and interactive demos on the site, or browse the [source code](https://github.com/artemiuss/ha-power-suite).
@@ -18,7 +20,5 @@ The suite includes six tools:
 ## More projects
 
 🛠️ **Windows & WSL** · PowerShell tools for [mounting physical disks in WSL](https://github.com/artemiuss/wsl-physical-disk-automount), [backups and disk maintenance](https://github.com/artemiuss/sysadmin-toolkit) and [UPS monitoring](https://github.com/artemiuss/powercom-ups-beeper).
-
-📝 **Android** · A [notes app](https://github.com/artemiuss/notes-android) that stores plain Markdown files in Google Drive, with sync designed to prevent text loss. [Download the APK](https://github.com/artemiuss/notes-android/releases/latest).
 
 🚴 **Cycling** · [Strava Segment Data](https://github.com/artemiuss/Strava-Segment-Data), a Chrome extension that shows who created a segment and when.

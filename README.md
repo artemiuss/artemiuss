@@ -4,7 +4,12 @@ Write offline on your phone and sync with Google Drive. Your notes are plain Mar
 
 Edited the same note on two devices? Both versions are kept, so you can compare them line by line.
 
-[![Compare the Drive and phone versions of Lentil soup.md](previews/notes.svg)](https://github.com/artemiuss/notes-android/blob/main/docs/images/screenshots.png)
+<a href="https://github.com/artemiuss/notes-android/blob/main/docs/images/screenshots.png">
+  <picture>
+    <source media="(max-width: 600px)" srcset="previews/notes-mobile.png">
+    <img src="previews/notes.png" width="760" alt="Compare two versions of Ride.md with a new meeting time and packing list">
+  </picture>
+</a>
 
 [**Download the APK**](https://github.com/artemiuss/notes-android/releases/latest) · [Screenshots](https://github.com/artemiuss/notes-android/blob/main/docs/images/screenshots.png) · [Setup](https://github.com/artemiuss/notes-android#install)
 
@@ -12,7 +17,12 @@ Edited the same note on two devices? Both versions are kept, so you can compare 
 
 **Will the battery last until morning?** Set a target time, see which appliances draw the most power and decide what can stay on during an outage.
 
-[![Battery calculator showing 12 h 20 min at 76% charge and a 720 W load](previews/power.svg)](https://artemiuss.github.io/ha-power-suite/)
+<a href="https://artemiuss.github.io/ha-power-suite/">
+  <picture>
+    <source media="(max-width: 600px)" srcset="previews/power-mobile.png">
+    <img src="previews/power.png" width="760" alt="Battery calculator estimating 12 h 20 min at 76% charge and a 720 W load">
+  </picture>
+</a>
 
 [**Try the battery calculator**](https://artemiuss.github.io/ha-power-suite/) · [Demos](https://artemiuss.github.io/ha-power-suite/#demos)
 
